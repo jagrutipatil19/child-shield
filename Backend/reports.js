@@ -1,5 +1,5 @@
 (function(){
-const reportsAPI = window.childShildSupabase;
+const reportsAPI = window.childShieldSupabase;
 
 const reportForm = document.getElementById("reportForm");
 
