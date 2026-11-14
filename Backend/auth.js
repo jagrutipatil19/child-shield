@@ -1,5 +1,5 @@
 (function () {
-  const authClient = window.childShildSupabase;
+  const authClient = window.childShieldSupabase;
 
   function showMessage(message, isError = false) {
     const output = document.getElementById("authMessage");
