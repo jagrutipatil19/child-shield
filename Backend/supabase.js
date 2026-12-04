@@ -1,5 +1,5 @@
 
-const SUPABASE_URL = "https://gxlaonyvvsxquoqskdne.supabase.co";
+const SUPABASE_URL = "https://gxlaonyvvsxquoqskdne.supabase.co'";
 const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_QJw1FntoKfbd_n85VWQ-Xw_Vn0oyLsm";
 
 let client = null;
