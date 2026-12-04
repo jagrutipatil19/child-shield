@@ -17,13 +17,13 @@ if (window.supabase && typeof window.supabase.createClient === "function") {
     );
   } else {
     console.warn(
-      "ChildShild: Supabase credentials are not configured yet. Replace YOUR_SUPABASE_PROJECT_URL and YOUR_SUPABASE_PUBLISHABLE_KEY in Backend/supabase.js with your project details."
+      "ChildShield: Supabase credentials are not configured yet. Replace YOUR_SUPABASE_PROJECT_URL and YOUR_SUPABASE_PUBLISHABLE_KEY in Backend/supabase.js with your project details."
     );
   }
 } else {
   console.error(
-    "ChildShild: Supabase JS library not found. Ensure the CDN script tag is included before Backend/supabase.js."
+    "ChildShield: Supabase JS library not found. Ensure the CDN script tag is included before Backend/supabase.js."
   );
 }
 
-window.childShildSupabase = client;
+window.childShieldSupabase = client;
